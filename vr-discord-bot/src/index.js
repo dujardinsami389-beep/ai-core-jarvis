@@ -29,6 +29,9 @@ client.on(Events.GuildMemberAdd, async member => {
 client.on(Events.InteractionCreate, async interaction => {
   try {
     if (interaction.isChatInputCommand()) {
+      if (interaction.commandName === 'ironsector') {
+        return interaction.reply({ ephemeral: true, embeds: [new EmbedBuilder().setColor(0xe6bc58).setTitle('IRON SECTOR VR — Bonus de lancement').setDescription('5 caisses cosmétiques offertes dans la version 0.20 mise à jour, une seule fois par inventaire local. Aucun achat ni adhésion Discord nécessaire. Ouvre le casier dans le jeu pour les découvrir. Version en développement.')] });
+      }
       if (interaction.commandName === 'aide') {
         return interaction.reply({ ephemeral: true, content: '**Commandes VR**\n`/groupe` pour chercher des joueurs, `/sortie` pour annoncer une soirée et `/candidature` pour rejoindre la communauté.' });
       }
