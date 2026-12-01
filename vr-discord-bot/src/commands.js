@@ -7,6 +7,7 @@ const channelOption = builder => builder.addChannelOption(option => option
   .setRequired(true));
 
 export const commands = [
+  new SlashCommandBuilder().setName('ironsector').setDescription('Découvrir le bonus de lancement IRON SECTOR VR'),
   new SlashCommandBuilder().setName('aide').setDescription('Voir comment utiliser le bot VR'),
   new SlashCommandBuilder().setName('candidature').setDescription('Envoyer une candidature à la communauté VR'),
   channelOption(new SlashCommandBuilder().setName('groupe').setDescription('Trouver des joueurs pour une session VR'))
